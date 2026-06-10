@@ -1,0 +1,88 @@
+.login-container {
+  .brand {
+    width: 130px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: 0px auto;
+  }
+
+  h1 {
+    margin: 30px 0px;
+    font-size: 22px;
+    line-height: 35px;
+    font-weight: normal;
+    text-align: center;
+    color: #333333;
+    span {
+      color: @primary-color;
+    }
+    small {
+      display: block;
+      font-size: 14px;
+    }
+  }
+
+  .form {
+    width: 95%;
+    max-width: 300px;
+    margin: 0px auto;
+
+    input {
+      text-align: center;
+    }
+
+    .ant-form-item {
+      margin-bottom: 5px;
+    }
+
+    .ant-form-item-label {
+      display: none;
+    }
+
+    footer {
+      margin: 20px 0px;
+
+      .ant-row {
+        align-items: center;
+      }
+    }
+
+    .quick-menu {
+      text-align: right;
+      height: 100%;
+    }
+
+    .quick-menu ul {
+      list-style: none;
+      margin: 0px -5px;
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-end;
+      align-items: center;
+
+      li a {
+        display: block;
+        color: #333333;
+        font-size: 12px;
+        padding: 0px 5px;
+      }
+
+      li + li {
+        margin-left: 1px;
+        position: relative;
+      }
+      li + li:before {
+        position: absolute;
+        left: -1px;
+        top: 4px;
+        width: 1px;
+        height: 10px;
+        background-color: #333333;
+        display: block;
+        content: ' ';
+        //border-left: 1px solid #333333;
+      }
+    }
+  }
+}

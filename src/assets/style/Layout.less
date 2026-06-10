@@ -1,0 +1,735 @@
+.auth-layout {
+  height: 100%;
+  overflow-y: scroll;
+  padding: 35px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #eeeeee;
+}
+
+.basic-layout {
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  background-color: #eeeeee;
+
+  > * {
+    width: 100%; /* 210610 추가 (윈도우 팝업 사이즈 반응형으로 조절) */
+    height: 100%;
+  }
+
+  > aside {
+    width: 300px;
+    min-width: 300px;
+    background-color: #fff;
+    box-shadow: 10px 10px 10px 0 rgba(0, 0, 0, 0.05);
+
+    header {
+      height: 80px;
+      background-color: @primary-color;
+    }
+  }
+
+  > section {
+    flex: 1;
+    width: calc(100% - 300px);
+    > div {
+      width: 100%;
+      height: 100%;
+      overflow-y: scroll;
+      padding: 35px 30px;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin: 0;
+      padding: 0px;
+    }
+  }
+}
+
+/** reset.css **/
+ul,
+ol,
+li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.clear:after,
+ul::after,
+ol::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.hide {
+  display: inline-block;
+  overflow: hidden;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+}
+
+.ant-table table {
+  border-collapse: collapse;
+  border-spacing: 0;
+
+  th,
+  td {
+    box-sizing: border-box;
+  }
+}
+
+i {
+  font: inherit;
+}
+
+/* common */
+.ant-picker {
+  width: 200px;
+  height: 38px;
+  padding: 9px 12px 10px 10px;
+  border-radius: 4px;
+  -webkit-border-radius: 4px;
+  border: solid 1px #dededf;
+  background-color: #fff;
+  font-family: 'Roboto';
+  color: #bcbcbc;
+}
+
+.select-area {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  ul {
+    flex-direction: row;
+    align-items: center;
+    flex: 1;
+    display: flex;
+
+    li {
+      margin-right: 30px;
+    }
+  }
+
+  .ant-radio-group {
+    margin-top: 8px;
+    margin: 0;
+
+    label {
+      margin-right: 20px;
+      line-height: 1.71;
+      color: rgba(0, 0, 0, 0.8);
+      &:last-child {
+        margin: 0;
+      }
+    }
+
+    input {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .ant-select-selector {
+    width: 200px !important;
+    height: 38px;
+    padding: 7px 4px 7px 10px;
+    border-radius: 4px;
+    -webkit-border-radius: 4px;
+    border: solid 1px #dededf;
+    background-color: #fff;
+    color: #bcbcbc;
+  }
+}
+
+.select-box {
+  display: flex;
+}
+
+.ant-btn {
+  height: 40px;
+  padding: 0 26px;
+  border-radius: 3px;
+  -webkit-border-radius: 3px;
+  border: solid 1px #5f0080;
+  line-height: 39px;
+}
+
+.btn_box button:first-child {
+  margin: 0;
+}
+
+.sub-tit.ant-typography {
+  display: inline-block;
+  position: relative;
+  margin-bottom: 20px;
+  padding-left: 20.8px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #000;
+
+  &:before {
+    content: '';
+    display: block;
+    position: absolute;
+    top: 10px;
+    left: 0;
+    width: 6px;
+    height: 6px;
+    background-color: #5f0080;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+  }
+}
+
+.table-top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.table-list {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex: 1;
+  margin-bottom: 20px;
+
+  li {
+    margin-right: 30px;
+    font-size: 12px;
+    font-weight: 500;
+
+    span {
+      position: relative;
+      margin-left: 16px;
+      font-family: 'Roboto';
+      font-size: 12px;
+      line-height: 1.33;
+      color: rgba(102, 102, 102, 0.9);
+
+      &:before {
+        content: ':';
+        display: block;
+        position: absolute;
+        top: 0;
+        left: -10px;
+      }
+    }
+  }
+}
+
+.table-area {
+  .btn_box button {
+    margin-top: -11px;
+    font-size: 15px;
+  }
+  section {
+    margin-top: 50px;
+
+    &:first-of-type {
+      margin-top: 0;
+    }
+  }
+  i {
+    margin-left: 6px;
+    font-size: 12px;
+  }
+}
+
+.flex-box {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  h2 {
+    flex: 1;
+  }
+  .btn-down {
+    margin-top: -11px;
+  }
+}
+
+.btn-down {
+  position: relative;
+  padding-right: 40px;
+  background-color: #333;
+  &:hover,
+  &:focus {
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+}
+
+.ant-btn.btn-down {
+  .anticon {
+    position: absolute;
+    top: 50%;
+    right: 17px;
+    margin-top: -8px;
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+  span {
+    margin: 0;
+  }
+}
+
+/****/
+
+.tableA table,
+.ant-table-thead > tr > th {
+  text-align: center;
+}
+.tableA {
+  table {
+    border: 1px solid #dededf;
+    word-break: keep-all;
+    white-space: nowrap;
+  }
+  .ant-table-thead > tr > th {
+    background-color: #f9fafb;
+    text-align: center !important;
+  }
+  tr th:last-child,
+  tr td:last-child {
+    border-right: 0 !important;
+  }
+  tr:last-child td {
+    border-bottom: 0 !important;
+  }
+  button {
+    cursor: pointer;
+  }
+  .ant-radio-group {
+    label {
+      margin-right: 22px;
+      &:last-child {
+        margin-right: 0;
+      }
+    }
+  }
+}
+/*.ant-table-cell-fix-left {position: relative; z-index: 100;}
+.ant-table-cell-fix-left:after {content: ''; display: block; position: absolute; top: 0; right: 0; width: 1px; height: 100%; background-color: #dededf;}*/
+.ant-table-thead > tr > th,
+.ant-table-tbody > tr > td {
+  padding: 6px;
+}
+.linkTxt {
+  text-decoration: underline;
+  background: none;
+  border: 0;
+  color: #5f0080;
+  &:hover,
+  &:focus {
+    text-decoration: underline;
+  }
+}
+.state {
+  padding: 1px 13px;
+  border-radius: 3px;
+  -webkit-border-radius: 3px;
+  border: solid 1px #5f0080;
+  font-size: 12px;
+  color: #5f0080;
+  background: none;
+}
+.btn-purple {
+  background-color: #5f0080;
+  color: #fff;
+  font-weight: 300;
+}
+/* 210611 버튼 추가 */
+.btn-gray {
+  background-color: #333;
+  color: #fff;
+  font-weight: 300;
+}
+
+.ant-table-pagination.ant-pagination {
+  margin-bottom: 0;
+}
+
+.ant-dropdown-menu-item {
+  width: 100%;
+}
+
+.ant-description-input {
+  width: 300px;
+  height: 40px;
+  border-radius: 4px;
+}
+
+.ant-button-small {
+  width: 58px;
+  height: 40px;
+  padding-left: 0;
+  padding-right: 0;
+  margin: 0;
+}
+
+.ant-select {
+  width: 200px;
+}
+
+.ant-checkbox-text {
+  margin-right: 13px;
+  width: 18px;
+  height: 18px;
+}
+
+.center-buttons {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+  margin-top: 30px;
+}
+
+.search-form {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 2px #dededf solid;
+
+  Form {
+    width: 100%; /* 210610 추가 (영역 잡기) */
+  }
+}
+
+.input-area {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+}
+.intable-inputset {
+  display: flex;
+  align-items: center;
+  .ant-input-affix-wrapper {
+    padding: 8px 12px;
+  }
+  .ant-btn {
+    height: 34px;
+    line-height: 32px;
+    padding: 0 16px;
+    min-width: auto;
+    > span {
+      font-size: 12px;
+      line-height: 32px;
+    }
+  }
+}
+
+/* 210609 추가 */
+.ant-form-item {
+  margin-bottom: 0;
+}
+
+.deposit {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 50px;
+  margin-bottom: 10px;
+  strong {
+    margin-right: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 40px;
+  }
+  input {
+    width: 204px;
+    color: #5f0080;
+    font-size: 16px;
+    text-align: right;
+  }
+}
+
+.txtRight input {
+  text-align: right;
+}
+
+.popupTitle {
+  margin-bottom: 50px;
+  text-align: center;
+  text-decoration: underline;
+}
+
+/* 210611 추가 */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  line-height: 1.2;
+}
+
+.mt5 {
+  margin-top: 5px !important;
+}
+.mt10 {
+  margin-top: 10px !important;
+}
+.mt15 {
+  margin-top: 15px !important;
+}
+.mt20 {
+  margin-top: 20px !important;
+}
+.mt25 {
+  margin-top: 25px !important;
+}
+.mt30 {
+  margin-top: 30px !important;
+}
+.mt35 {
+  margin-top: 35px !important;
+}
+.mt40 {
+  margin-top: 40px !important;
+}
+.mt45 {
+  margin-top: 45px !important;
+}
+.mt50 {
+  margin-top: 50px !important;
+}
+
+.mb5 {
+  margin-bottom: 5px !important;
+}
+.mb10 {
+  margin-bottom: 10px !important;
+}
+.mb15 {
+  margin-bottom: 15px !important;
+}
+.mb20 {
+  margin-bottom: 20px !important;
+}
+.mb25 {
+  margin-bottom: 25px !important;
+}
+.mb30 {
+  margin-bottom: 30px !important;
+}
+.mb35 {
+  margin-bottom: 35px !important;
+}
+.mb40 {
+  margin-bottom: 40px !important;
+}
+.mb45 {
+  margin-bottom: 45px !important;
+}
+.mb50 {
+  margin-bottom: 50px !important;
+}
+
+.ml5 {
+  margin-left: 5px !important;
+}
+.ml10 {
+  margin-left: 10px !important;
+}
+.ml15 {
+  margin-left: 15px !important;
+}
+.ml20 {
+  margin-left: 20px !important;
+}
+.ml25 {
+  margin-left: 25px !important;
+}
+.ml30 {
+  margin-left: 30px !important;
+}
+.ml35 {
+  margin-left: 35px !important;
+}
+.ml40 {
+  margin-left: 40px !important;
+}
+.ml45 {
+  margin-left: 45px !important;
+}
+.ml50 {
+  margin-left: 50px !important;
+}
+
+.mr5 {
+  margin-right: 5px !important;
+}
+.mr10 {
+  margin-right: 10px !important;
+}
+.mr15 {
+  margin-right: 15px !important;
+}
+.mr20 {
+  margin-right: 20px !important;
+}
+.mr25 {
+  margin-right: 25px !important;
+}
+.mr30 {
+  margin-right: 30px !important;
+}
+.mr35 {
+  margin-right: 35px !important;
+}
+.mr40 {
+  margin-right: 40px !important;
+}
+.mr45 {
+  margin-right: 45px !important;
+}
+.mr50 {
+  margin-right: 50px !important;
+}
+
+.sub-each > div {
+  margin-bottom: 50px;
+}
+.sub-each > div:last-of-type {
+  margin: 0;
+}
+.underLine {
+  margin-bottom: 50px;
+  padding-bottom: 50px;
+  border-bottom: 2px solid #dededf;
+}
+textarea {
+  resize: none;
+}
+.fc-purple {
+  color: #5f0080;
+}
+
+/* 210614 추가 */
+.emailForm .ant-form-item-control-input-content {
+  display: flex;
+  > span {
+    display: inline-block;
+    margin: 8px 5px 0;
+  }
+}
+.block {
+  display: block;
+}
+.inline {
+  display: inline;
+}
+.inlineB {
+  display: inline-block;
+}
+.form .ant-form-item-control label:last-child {
+  margin-right: 0;
+  span {
+    padding-right: 0;
+  }
+}
+.form2 {
+  .ant-form-item {
+    flex-direction: row;
+  }
+  &.ant-form-horizontal .ant-form-item-control {
+    text-align: right;
+  }
+  .ant-form-item-label
+    > label.ant-form-item-required:not(.ant-form-item-required-mark-optional)::before {
+    display: none;
+  }
+}
+.footBtn .ant-row {
+  display: block;
+}
+.login-container .form .form2 .ant-form-item-label {
+  display: flex;
+}
+.formRadio .ant-radio-group {
+  display: flex;
+  flex: 1;
+}
+.formRadio label {
+  flex: 1;
+  justify-content: center;
+  margin-right: 0;
+}
+.ant-form-item-label > label {
+  margin-right: 10px;
+}
+
+.popup {
+  background-color: #fff;
+  overflow-x: auto;
+  > div {
+    padding: 50px 56px 80px;
+  }
+}
+
+/* 210618 추가 */
+.popup2 {padding: 50px 56px 80px;}
+.popup3 {width: 800px; padding: 50px 56px 80px;}
+.btnDel-1 > li {
+  position: relative;
+  button {position: absolute; top: 0; right: -13px; width: 10px; height: 10px; padding: 0; background: url(../../img/delete_2.png) no-repeat center; border: 0;
+    &:hover, &:focus {background: #fff url(../../img/delete_2.png) no-repeat center;}
+  }
+}
+.btnDel-2 {position: relative; width: 18px; height: 18px; padding: 8px 5px; background: #fff; border: solid 1.5px #5f0080; border-radius: 3px; -webkit-border-radius: 3px;
+  &:before {content: ''; display: block; position: absolute; top: 50%; left: 50%; width: 10px; height: 2px; margin-top: -1px; margin-left: -5px; background-color: #5f0080;}
+}
+.flex {display: flex;}
+.plus-minus {margin-right: 20px;
+  button {position: relative; width: 18px; height: 18px; padding: 4px; background-color: #5f0080; border: 0; margin-right: 8px; border-radius: 3px; -webkit-border-radius: 3px;
+    &:before {content: ''; display: block; position: absolute; top: 50%; left: 50%; width: 8px; height: 2px; margin-left: -4px; margin-top: -1px; background-color: #fff;}
+    &:after {content: ''; display: block; position: absolute; top: 50%; left: 50%; width: 2px; height: 10px; margin-left: -1px; margin-top: -5px; background-color: #fff;}
+    &:last-child {background-color: #bcbcbc;
+      &:after {display: none;}
+    }
+  }
+}
+.ant-checkbox-inner {border-color: #5f0080;}
+.btn-upDown button {margin-right: 6px; width: 18px; height: 18px; padding: 7px 5px; border: 0; border-radius: 3px; -webkit-border-radius: 3px; background: #fff url(../../img/arrow_up.png) no-repeat center;
+  &:last-child {margin: 0; background: #fff url(../../img/arrow_down.png) no-repeat center;}
+}
+.upload {display: flex;
+  > div {display: flex;}
+  input {width: 278px; height: 40px; line-height: 36px; padding-left: 12px; margin: 0 5.1px 5px 17.9px; border: solid 1px #e2e2e3;}
+}
+.file-delete {margin-left: 6px;}
+input[type="file"]::-webkit-file-upload-button {display: none;}
+
+@media (max-width: 1570px) {
+  .basic-layout > section, .popup {
+    overflow-x: auto;
+  }
+  .basic-layout > section > div {
+    width: 1290px;
+  }
+}
+@media (max-width: 1130px) {
+  .popup > div {
+    width: 1130px;
+  }
+}
+@media (max-width: 575px) {
+  .form2.ant-form-horizontal {
+    .ant-form-item-label,
+    .ant-form-item-control {
+      flex: auto;
+    }
+  }
+}
