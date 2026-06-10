@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/kurlyTest/static/css/main.20b4852f.chunk.css",
+    "main.js": "/kurlyTest/static/js/main.cf1f8529.chunk.js",
+    "main.js.map": "/kurlyTest/static/js/main.cf1f8529.chunk.js.map",
+    "runtime-main.js": "/kurlyTest/static/js/runtime-main.23043cc2.js",
+    "runtime-main.js.map": "/kurlyTest/static/js/runtime-main.23043cc2.js.map",
+    "static/js/2.a78743c9.chunk.js": "/kurlyTest/static/js/2.a78743c9.chunk.js",
+    "static/js/2.a78743c9.chunk.js.map": "/kurlyTest/static/js/2.a78743c9.chunk.js.map",
+    "index.html": "/kurlyTest/index.html",
+    "static/css/main.20b4852f.chunk.css.map": "/kurlyTest/static/css/main.20b4852f.chunk.css.map",
+    "static/js/2.a78743c9.chunk.js.LICENSE.txt": "/kurlyTest/static/js/2.a78743c9.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.23043cc2.js",
+    "static/js/2.a78743c9.chunk.js",
+    "static/css/main.20b4852f.chunk.css",
+    "static/js/main.cf1f8529.chunk.js"
+  ]
+}
