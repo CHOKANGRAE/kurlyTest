@@ -2,6 +2,7 @@
   "name": "kurly-settlement-front",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://chokangrae.github.io/kurlyTest",
   "dependencies": {
     "@ant-design/icons": "^4.6.2",
     "@craco/craco": "^6.1.2",
@@ -26,13 +27,16 @@
     "@babel/plugin-proposal-class-properties": "^7.13.0",
     "@babel/plugin-proposal-optional-chaining": "^7.14.2",
     "babel-plugin-root-import": "^6.6.0",
+    "gh-pages": "^6.3.0",
     "prettier": "^2.3.0"
   },
   "scripts": {
-    "start": "craco start",
-    "build": "craco build",
+    "start": "set NODE_OPTIONS=--openssl-legacy-provider && craco start",
+    "build": "set NODE_OPTIONS=--openssl-legacy-provider && craco build",
     "test": "craco test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [

@@ -3,7 +3,7 @@ import './assets/style/Auth.less';
 
 import React, { useEffect, useMemo, useState } from 'react';
 import {
-  BrowserRouter as Router,
+  HashRouter as Router,
   Route,
   Switch,
   useLocation,
